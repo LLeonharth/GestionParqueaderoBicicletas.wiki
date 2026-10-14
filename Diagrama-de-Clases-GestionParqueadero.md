@@ -1,2 +1,2 @@
-![alt](url)
-<img width="1278" height="926" alt="Diagrama de Clase Garage" src="https://github.com/user-attachments/assets/99543cd4-7d5b-49c1-b252-fbfd04b56ca5" />
+
+<img width="1278" height="925" alt="Diagrama de Clase" src="https://github.com/user-attachments/assets/4a4c8c90-28e6-4fdc-9749-bfa2708da890" />
